@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="systemy">
+        <item>BIN (2)</item>
+        <item>OCT (8)</item>
+        <item>DEC (10)</item>
+        <item>HEX (16)</item>
+    </string-array>
+</resources>
