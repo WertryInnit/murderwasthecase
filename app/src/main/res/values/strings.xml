@@ -2,8 +2,19 @@
     <string name="app_name">My Application</string>
     <string-array name="systemy">
         <item>BIN (2)</item>
+        <item>System 3</item>
+        <item>System 4</item>
+        <item>System 5</item>
+        <item>System 6</item>
+        <item>System 7</item>
         <item>OCT (8)</item>
+        <item>System 9</item>
         <item>DEC (10)</item>
+        <item>System 11</item>
+        <item>System 12</item>
+        <item>System 13</item>
+        <item>System 14</item>
+        <item>System 15</item>
         <item>HEX (16)</item>
     </string-array>
 </resources>

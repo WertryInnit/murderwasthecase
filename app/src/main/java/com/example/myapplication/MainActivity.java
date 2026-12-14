@@ -26,16 +26,19 @@ public class MainActivity extends AppCompatActivity {
 
     Button[] hexButtons;
 
-    int[] systemy = {2, 8, 10, 16};
-
-    String[] systemyNazwy = {
-            "BIN (2)",
-            "OCT (8)",
-            "DEC (10)",
-            "HEX (16)"
+    int[] systemy = {
+            2, 3, 4, 5, 6, 7, 8,
+            9, 10, 11, 12, 13, 14, 15, 16
     };
 
-    String wpisanaLiczba = "";
+    String[] systemyNazwy = {
+            "BIN (2)", "System 3", "System 4",
+            "System 5", "System 6", "System 7",
+            "OCT (8)", "System 9", "DEC (10)",
+            "System 11", "System 12", "System 13",
+            "System 14", "System 15", "HEX (16)"
+    };
+    String wpisanaLiczba = ""
 
     private void ustawPrzyciski(int system) {
         for (int i = 0; i < hexButtons.length; i++) {
